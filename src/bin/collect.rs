@@ -180,7 +180,7 @@ impl Commands {
                         )),
                         Box::new(stress_tests::StressTest::on(
                             "many_cubes".to_string(),
-                            vec![("benchmark".to_string(), None)],
+                            vec![],
                             15000,
                         )),
                         Box::new(stress_tests::StressTest::on(
